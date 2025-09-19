@@ -1,0 +1,6 @@
+@CSharpEğitimKampı_HostAddress = http://localhost:5079
+
+GET {{CSharpEğitimKampı_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
